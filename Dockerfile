@@ -1,4 +1,4 @@
-FROM maven:3.9.9-eclipse-temurin-23 AS builder
+FROM maven:3.9.9-eclipse-temurin-21 AS builder
 ENV MAXWELL_VERSION=1.44.1 KAFKA_VERSION=1.0.0
 
 
@@ -20,7 +20,7 @@ RUN cd /workspace \
     && echo "$MAXWELL_VERSION" > /REVISION
 
 # Build clean image with non-root priveledge
-FROM openjdk:23-jdk-slim
+FROM eclipse-temurin:21-jdk-jammy
 
 RUN apt-get update \
     && apt-get -y upgrade
