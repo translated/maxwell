@@ -156,10 +156,13 @@
 
   <dependencies>
     <!-- very important deps -->
+    <!-- translated fork: streaming TRANSACTION_PAYLOAD unwrap (binlog_transaction_compression).
+         Built from sibling repo mysql-binlog-connector-java (branch mysql-binlog-zstd-compression-support);
+         the Docker build compiles and installs it first (see Dockerfile / deploy.sh). -->
     <dependency>
       <groupId>com.zendesk</groupId>
       <artifactId>mysql-binlog-connector-java</artifactId>
-      <version>0.30.1</version>
+      <version>0.30.4-SNAPSHOT</version>
     </dependency>
     <dependency>
       <groupId>com.mchange</groupId>
